@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Фільмотека</title>
+</head>
+<body>
+	<a href="/logout">Вийти</a>
+    <h1>База даних фільмів</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Назва</th>
+                <th>Рік</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{#each movies}} {{>listItem}} {{/each}}
+        </tbody>
+    </table>
+    <a href="/movie/form">new</a>
+</body>
+</html>

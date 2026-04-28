@@ -1,0 +1,15 @@
+<tr>
+  <td>{{this.id}}</td>
+  <td>{{this.title}}</td>
+  <td>{{this.year}}</td>
+  <td>
+    <a href="/movie/rate/{{this.id}}/1">{{star this.userRating 1}}</a>
+    <a href="/movie/rate/{{this.id}}/2">{{star this.userRating 2}}</a>
+    <a href="/movie/rate/{{this.id}}/3">{{star this.userRating 3}}</a>
+    <a href="/movie/rate/{{this.id}}/4">{{star this.userRating 4}}</a>
+    <a href="/movie/rate/{{this.id}}/5">{{star this.userRating 5}}</a>
+    <span>({{overall this.sumOfRatings this.numOfRatings}})</span>
+  </td>
+  <td><a href="/movie/delete/{{this.id}}">delete</a></td>
+  <td><a href="/movie/form/{{this.id}}">edit</a></td>
+</tr>
